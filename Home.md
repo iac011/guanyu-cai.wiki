@@ -1,4 +1,4 @@
-# Dr. Guanyu Cai
+# Guanyu Cai
 
 ![Profile Picture](https://iac011.github.io/images/avatar.jpg)
 
@@ -8,12 +8,11 @@
 
 ---
 
-## 🧭 About Me
-I am **Dr. Guanyu Cai**, a materials scientist and postdoctoral researcher at **Institut de Recherche de Chimie Paris (IRCP), Chimie ParisTech – PSL University**, affiliated with **CNRS**.  
-My research expertise spans **optical and photonic materials**, **persistent luminescence**, **optical data storage**, **nanothermometry**, and **bioimaging**.  
-Currently, I lead the **APEX Stent Project**, an AI-assisted, data-driven research initiative for next-generation biodegradable coronary stents.
+## 🧭 Dr. Guanyu Cai is a materials scientist at **Institut de Recherche de Chimie Paris (IRCP), Chimie ParisTech – PSL University**, affiliated with **CNRS**. He is a pioneer in the field of time/temperature resolved multimodal optical anti-counterfeiting methods based on long-lasting phosphors across scales.
+His research expertise spans **optical and photonic materials**, **persistent luminescence**, **optical data storage**, **nanothermometry**, and **bioimaging**.  
+Currently, Dr. Cai leads an AI-assisted, data-driven research initiative for next-generation biodegradable coronary stents which is an important work of the **[APEX Stent Project →](https://iac011.github.io/apex-stent/)**.
 
-🔗 **[Visit my personal website →](https://iac011.github.io/)**
+🔗 **[Visit his personal website →](https://iac011.github.io/guanyu-cai)**
 
 ---
 
@@ -36,16 +35,17 @@ Currently, I lead the **APEX Stent Project**, an AI-assisted, data-driven resear
 - **Corrosion and Degradation Mechanisms**  
   Investigating metallic biomaterials (Fe, CoCr) and nanocoatings for controlled biodegradation.
 
-📄 **[Full Project List →](https://iac011.github.io/projects.html)**
+📄 **[Full Project List →](https://iac011.github.io/guanyu-cai/projects.html)**
 
 ---
 
 ## 🏆 Awards & Funding
-- *Young Scientist Award*, [Conference Name], Year.
-- PI on multiple grants from **CNRS** and **European Research Funding** bodies.
-- Recipient of **[Fellowship Name]** for international research mobility.
+- 2025 (March), the winner of the Materials 2025 Best Paper Awards
+- 2024 (July), the winner of Erasmus+ staff program / Ghent University in Belgium,
+- 2024 (April), Best Researcher Award in Persistent luminescence / AMO physics
+- 2019 (June - Sept.), the winner of Erasmus+ Master exchange scholarship / TU Dresden in Germany,
 
-📄 **[Full Awards & Grants →](https://iac011.github.io/awards.html)**
+📄 **[Full Awards & Grants →](https://iac011.github.io/guanyu-cai/awards.html)**
 
 ---
 
@@ -54,15 +54,15 @@ Currently, I lead the **APEX Stent Project**, an AI-assisted, data-driven resear
 **Programming & AI:** Python, TensorFlow, YOLOv8, MySQL  
 **Data Analysis & Visualization:** OriginLab, MATLAB, ImageJ
 
-📄 **[See Full Skills List →](https://iac011.github.io/skills.html)**
+📄 **[See Full Skills List →](https://iac011.github.io/guanyu-cai/skills.html)**
 
 ---
 
 ## 📬 Contact
 - **Email:** guanyu.cai@chimieparistech.psl.eu  
-- **Google Scholar:** [Scholar Profile](https://scholar.google.com/)  
-- **LinkedIn:** [LinkedIn Profile](https://linkedin.com/)  
-- **GitHub Pages:** [Personal Website](https://iac011.github.io/)
+- **Google Scholar:** [Scholar Profile](https://scholar.google.com/citations?hl=zh-CN&user=GUCwOnQAAAAJ)  
+- **Work Position:** [LinkedIn Profile](https://www.ircp.cnrs.fr/membre/guanyu-cai/)  
+- **GitHub Pages:** [Personal Website](https://iac011.github.io/guanyu-cai)
 
 ---
 
