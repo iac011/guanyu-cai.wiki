@@ -1,11 +1,6 @@
 # Guanyu Cai
 
-![Profile Picture](https://iac011.github.io/images/avatar.jpg)
-
-**Postdoctoral Researcher**  
-**IRCP, Chimie ParisTech – PSL University | CNRS**  
-**Materials Science • Photonics • AI-assisted Biomedical Research**
-
+![Profile Picture](https://iac011.github.io/guanyu-cai/images/avatar.jpg)
 ---
 
 ## 🧭 Dr. Guanyu Cai is a materials scientist at **Institut de Recherche de Chimie Paris (IRCP), Chimie ParisTech – PSL University**, affiliated with **CNRS**. He is a pioneer in the field of time/temperature resolved multimodal optical anti-counterfeiting methods based on long-lasting phosphors across scales.
